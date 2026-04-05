@@ -1,7 +1,7 @@
 # 🩺 Code Medic
 **The non-coder's surgical tool for Python scripts.**
 
-Are you a professional (CA, Auditor, Lawyer) who uses Python utilities but hates touching the code? 
+Are you someone who creates / maintain small Python utilities but hates touching the code? 
 **Code Medic** lets you apply fixes and updates without ever opening a text editor.
 
 ### 🚀 Features
